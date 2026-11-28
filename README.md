@@ -2,6 +2,10 @@
 
 AutoWorth is a group software engineering project exploring used car prices. The repository includes exploratory analysis, data cleaning, a browser based car valuation and listings prototype, project presentations, and source datasets.
 
+## Live application
+
+[Open AutoWorth on Netlify](https://autoworth-21c47b.netlify.app)
+
 ## Project team
 
 Class G1, Group 1: Tess Mullen, Karolina Abdrashitova, Pedro Aurelio Doretto Alencastre, Sam Jolie de Graaf, and Tyler Hattab.
