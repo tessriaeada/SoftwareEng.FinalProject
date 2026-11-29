@@ -17,7 +17,7 @@ Class G1, Group 1: Tess Mullen, Karolina Abdrashitova, Pedro Aurelio Doretto Ale
 - `clean_data.py`: removes duplicate and out of scope listings, applies documented ranges and standardizes brand/model text. Saves `cars_clean.zip`.
 - `charts/`: generated data exploration charts.
 - `PLAN.md`: project goals, work plan and known limitations.
-- [AutoWroth-Final-Presentation.pptx](AutoWroth-Final-Presentation.pptx): final project presentation.
+- [AutoWorth-Final-Presentation.pptx](AutoWorth-Final-Presentation.pptx): final project presentation.
 - `AutoWorth_Group_Project_Presentation_v5.pptx` and `AutoWorth_Group_Project_Presentation_v6.pptx`: earlier presentation versions.
 - `index.html`: redirects to the AutoWorth demo at `autoworth/index.html`.
 
