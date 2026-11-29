@@ -66,6 +66,11 @@ Dataset attribution: Ali Hussain, Kaggle. Kaggle lists the dataset's license as 
 - The root cleaning script filters listings to US records, prices from $1,000 to $150,000, model years 2000–2027, and mileage from 0 to 500,000 miles. Those are project cleaning choices and may exclude unusual but valid cars.
 - The Kaggle CSV is independent of the listings archive and is not the active estimator dataset.
 - AutoWorth is a local prototype. Accounts and messages are stored locally; there is no email verification.
+-  Mileage units are uncertain. The EDA report labels mileage in km, while car_price_dataset_recovered.csv calls the same values "miles". The true unit is probably km.
+- The recovered dataset looks synthetic: car age and mileage are perfectly correlated (+1.00), which real listings never are. This is part of why model scores are so high, so treat them as results within this dataset, not real-world accuracy.
+- The EDA report (R² 0.987, average error $1,060) and the model diagnostic (R² 0.973, average error $1,493) used different test samples, which is why their numbers differ.
+- The EDA report was run on an earlier 25-column car_price_dataset.csv that is not in this repository.
+- Prices are assumed to be USD. The EDA found cities from several countries and no currency column.
 
 ## Project documents
 
