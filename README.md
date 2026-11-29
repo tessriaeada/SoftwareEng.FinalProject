@@ -46,6 +46,7 @@ This repository contains distinct datasets for different project purposes:
 python3 -m pip install -r requirements.txt
 python3 explore_data.py
 python3 clean_data.py
+python3 train_models.py
 ```
 
 `explore_data.py` requires pandas and matplotlib; `clean_data.py` requires pandas. The cleaned output is `cars_clean.zip`, and the exploration charts are saved under `charts/`.
