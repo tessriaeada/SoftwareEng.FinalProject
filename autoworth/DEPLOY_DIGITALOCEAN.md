@@ -16,8 +16,8 @@ Open the Droplet in DigitalOcean, choose **Console**, then run:
 sudo apt-get update
 sudo apt-get install -y git docker.io docker-compose-v2
 sudo systemctl enable --now docker
-git clone --depth 1 --branch main https://github.com/jordi-torras-ai/eada-bootcamp-2026.git
-cd eada-bootcamp-2026/autoworth
+git clone --depth 1 --branch main https://github.com/tessriaeada/SoftwareEng.FinalProject.git
+cd SoftwareEng.FinalProject/autoworth
 sudo docker compose up -d --build
 ```
 
